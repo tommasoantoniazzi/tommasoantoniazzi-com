@@ -1,0 +1,12 @@
+# Credits & notes: Tommaso Antoniazzi, v11 minimal
+- Typeface: Geist (Vercel), SIL Open Font License 1.1, self-hosted in `fonts/` (licence in `fonts/LICENSE-Geist.txt`).
+- Portrait: Tommaso's own photo (`assets/tommaso.webp`, 400 px, shown at 200 css px).
+- Business images: screenshots of cartoonmarketing.co and offersaccelerator.com; Themely is a screenshot of the local Themely build (themely.ai currently shows a parked page).
+- Results: every visible item links to its source post on X.
+  - 6M: Tommaso's own post of 26 Nov 2026 ("this video made 6m views on ig"), https://x.com/T1_antoniazzi/status/2126056158179766545 (self-reported Instagram number).
+  - 37K views / 370 bookmarks: X public metrics of his article "How to Automate Organic Marketing for your App with AI", read on 2 Dec 2026 (37,326 impressions, 370 bookmarks), https://x.com/T1_antoniazzi/status/2124996399645237396. Update the numbers if you want them current.
+  - Items marked data-status="confirm" or "empty" in index.html are hidden; open the page with `?edit=1` to see them.
+- "Find your fit": answers come from `fit.js`. With `FIT_ENDPOINT` empty (default) it runs entirely in the browser: nothing typed is stored or sent. To use an AI later, see `AI_SETUP.md` (never put an API key in the site).
+- Hero images: see the HERO IMAGES SLOT comment in index.html.
+- No third-party scripts, no CDN. Plain HTML, CSS and vanilla JS.
+- URL flags: `?edit=1` shows placeholder slots, `?nointro=1` skips the load sequence, `?cursor=1` shows a cursor dot (for recordings), `?capture=1` frame-by-frame capture hooks.
